@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "2jL05IBn4qFm0iFJUHmlxRXXDININIFAl/Jo/MPufRRpF31ABwu0GDQPP8utKAsAd7q5i9mPPWGzQruHC/FBPw==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\202\\Desktop\\Proje_ManavOtomasyonu-main\\Proje_ManavOtomasyonu\\Proje_ManavOtomasyonu.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\202\\.nuget\\packages\\microsoft.dotnet.ilcompiler\\8.0.4\\microsoft.dotnet.ilcompiler.8.0.4.nupkg.sha512",
+    "C:\\Users\\202\\.nuget\\packages\\microsoft.net.illink.tasks\\8.0.4\\microsoft.net.illink.tasks.8.0.4.nupkg.sha512",
+    "C:\\Users\\202\\.nuget\\packages\\runtime.win-x64.microsoft.dotnet.ilcompiler\\8.0.4\\runtime.win-x64.microsoft.dotnet.ilcompiler.8.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}

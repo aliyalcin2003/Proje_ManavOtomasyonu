@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Proje_ManavOtomasyonu": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+C:\Users\yalci\Desktop\ALİ\C# Projelerim\Proje_ManavOtomasyonu\bin\Debug\net8.0\Proje_ManavOtomasyonu.exe
+C:\Users\yalci\Desktop\ALİ\C# Projelerim\Proje_ManavOtomasyonu\obj\Debug\net8.0\Proje_ManavOtomasyonu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yalci\Desktop\ALİ\C# Projelerim\Proje_ManavOtomasyonu\obj\Debug\net8.0\Proje_ManavOtomasyonu.AssemblyInfoInputs.cache
+C:\Users\yalci\Desktop\ALİ\C# Projelerim\Proje_ManavOtomasyonu\obj\Debug\net8.0\Proje_ManavOtomasyonu.AssemblyInfo.cs
+C:\Users\yalci\Desktop\ALİ\C# Projelerim\Proje_ManavOtomasyonu\obj\Debug\net8.0\Proje_ManavOtomasyonu.csproj.CoreCompileInputs.cache
+C:\Users\yalci\Desktop\ALİ\C# Projelerim\Proje_ManavOtomasyonu\obj\Debug\net8.0\Proje_ManavOtomasyonu.sourcelink.json
+C:\Users\yalci\Desktop\ALİ\C# Projelerim\Proje_ManavOtomasyonu\obj\Debug\net8.0\Proje_ManavOtomasyonu.dll
+C:\Users\yalci\Desktop\ALİ\C# Projelerim\Proje_ManavOtomasyonu\obj\Debug\net8.0\refint\Proje_ManavOtomasyonu.dll
+C:\Users\yalci\Desktop\ALİ\C# Projelerim\Proje_ManavOtomasyonu\obj\Debug\net8.0\Proje_ManavOtomasyonu.pdb
+C:\Users\yalci\Desktop\ALİ\C# Projelerim\Proje_ManavOtomasyonu\bin\Debug\net8.0\Proje_ManavOtomasyonu.deps.json
+C:\Users\yalci\Desktop\ALİ\C# Projelerim\Proje_ManavOtomasyonu\bin\Debug\net8.0\Proje_ManavOtomasyonu.runtimeconfig.json
+C:\Users\yalci\Desktop\ALİ\C# Projelerim\Proje_ManavOtomasyonu\bin\Debug\net8.0\Proje_ManavOtomasyonu.dll
+C:\Users\yalci\Desktop\ALİ\C# Projelerim\Proje_ManavOtomasyonu\bin\Debug\net8.0\Proje_ManavOtomasyonu.pdb
+C:\Users\yalci\Desktop\ALİ\C# Projelerim\Proje_ManavOtomasyonu\obj\Debug\net8.0\Proje_ManavOtomasyonu.genruntimeconfig.cache
+C:\Users\yalci\Desktop\ALİ\C# Projelerim\Proje_ManavOtomasyonu\obj\Debug\net8.0\ref\Proje_ManavOtomasyonu.dll
+C:\Users\202\Desktop\Proje_ManavOtomasyonu-main\Proje_ManavOtomasyonu\bin\Debug\net8.0\Proje_ManavOtomasyonu.exe
+C:\Users\202\Desktop\Proje_ManavOtomasyonu-main\Proje_ManavOtomasyonu\bin\Debug\net8.0\Proje_ManavOtomasyonu.deps.json
+C:\Users\202\Desktop\Proje_ManavOtomasyonu-main\Proje_ManavOtomasyonu\bin\Debug\net8.0\Proje_ManavOtomasyonu.runtimeconfig.json
+C:\Users\202\Desktop\Proje_ManavOtomasyonu-main\Proje_ManavOtomasyonu\bin\Debug\net8.0\Proje_ManavOtomasyonu.dll
+C:\Users\202\Desktop\Proje_ManavOtomasyonu-main\Proje_ManavOtomasyonu\bin\Debug\net8.0\Proje_ManavOtomasyonu.pdb
+C:\Users\202\Desktop\Proje_ManavOtomasyonu-main\Proje_ManavOtomasyonu\obj\Debug\net8.0\Proje_ManavOtomasyonu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\202\Desktop\Proje_ManavOtomasyonu-main\Proje_ManavOtomasyonu\obj\Debug\net8.0\Proje_ManavOtomasyonu.AssemblyInfoInputs.cache
+C:\Users\202\Desktop\Proje_ManavOtomasyonu-main\Proje_ManavOtomasyonu\obj\Debug\net8.0\Proje_ManavOtomasyonu.AssemblyInfo.cs
+C:\Users\202\Desktop\Proje_ManavOtomasyonu-main\Proje_ManavOtomasyonu\obj\Debug\net8.0\Proje_ManavOtomasyonu.csproj.CoreCompileInputs.cache
+C:\Users\202\Desktop\Proje_ManavOtomasyonu-main\Proje_ManavOtomasyonu\obj\Debug\net8.0\Proje_ManavOtomasyonu.dll
+C:\Users\202\Desktop\Proje_ManavOtomasyonu-main\Proje_ManavOtomasyonu\obj\Debug\net8.0\refint\Proje_ManavOtomasyonu.dll
+C:\Users\202\Desktop\Proje_ManavOtomasyonu-main\Proje_ManavOtomasyonu\obj\Debug\net8.0\Proje_ManavOtomasyonu.pdb
+C:\Users\202\Desktop\Proje_ManavOtomasyonu-main\Proje_ManavOtomasyonu\obj\Debug\net8.0\Proje_ManavOtomasyonu.genruntimeconfig.cache
+C:\Users\202\Desktop\Proje_ManavOtomasyonu-main\Proje_ManavOtomasyonu\obj\Debug\net8.0\ref\Proje_ManavOtomasyonu.dll
